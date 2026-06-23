@@ -1,0 +1,21 @@
+slos:
+  - service: checkout-service
+    owner: payments-team
+    criticality: tier1
+    slo_target_percent: 99.9
+    window_days: 30
+    sli_file: checkout-service.csv
+
+  - service: recommendation-engine
+    owner: ml-platform-team
+    criticality: tier2
+    slo_target_percent: 99.5
+    window_days: 30
+    sli_file: recommendation-engine.csv
+
+  - service: user-profile-service
+    owner: identity-team
+    criticality: tier1
+    slo_target_percent: 99.9
+    window_days: 30
+    sli_file: user-profile-service.csv
