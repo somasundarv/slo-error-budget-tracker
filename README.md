@@ -1,5 +1,7 @@
 # slo-error-budget-tracker
 
+![CI](https://github.com/somasundarv/slo-error-budget-tracker/actions/workflows/ci.yml/badge.svg)
+
 Tracks SLO error-budget consumption and multi-window burn rate per service —
 the Google SRE workbook's multi-window, multi-burn-rate alerting approach,
 without needing a Prometheus + alerting-rules stack to try it out.
